@@ -29,12 +29,12 @@ I enjoy building practical applications, solving complex
 engineering problems, and exploring how software systems 
 can be made faster, reliable, and scalable.
 
-- 🎓 B.Tech graduate from Netaji Subhas University of Technology (NSUT).
-- 💻 Experienced in building full-stack applications and REST APIs.
-- 🧩 Solved 1300+ Data Structures and Algorithms problems.
-- 🏆 Global Rank 497 in TCS CodeVita Season 12.
-- 🌱 Currently exploring Next.js, High-Level Design, and Distributed Systems.
-- 🎯 Open to Software Development Engineering opportunities.
+- B.Tech graduate from Netaji Subhas University of Technology (NSUT).
+- Experienced in building full-stack applications and REST APIs.
+- Solved 1300+ Data Structures and Algorithms problems.
+- Global Rank 497 in TCS CodeVita Season 12.
+- Currently exploring Next.js, High-Level Design, and Distributed Systems.
+- Open to Software Development Engineering opportunities.
 
 ---
 
