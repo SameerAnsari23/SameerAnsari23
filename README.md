@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Sameer Ansari 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Software+Developer;Full+Stack+Developer;1000%2B+DSA+Problems+Solved;Backend+Engineering+Enthusiast;Building+Scalable+Web+Applications;Exploring+Distributed+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Software+Developer;Full+Stack+Developer;1300%2B+DSA+Problems+Solved;Backend+Engineering+Enthusiast;Building+Scalable+Web+Applications;Exploring+Distributed+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
