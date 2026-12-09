@@ -40,7 +40,7 @@ can be made faster, reliable, and scalable.
 
 ## 🛠️ Technical Skills
 
-### Languages
+<!--### Languages  -->
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cpp,c,java,python,js,html,css,js,react,tailwind,bootstrap,materialui,vite,nodejs,express,mongodb,mysql,prisma,git,github,vscode,postman,npm,yarn,vercel,nextjs&theme=dark" />
