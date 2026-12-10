@@ -133,17 +133,20 @@ can be made faster, reliable, and scalable.
 ## 🤝 Connect With Me
 
 <p align="center">
+  <a href="mailto:sameeransariscience@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sameer-ansari-674320307/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/SameerAnsari23">
-    <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"/>
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://leetcode.com/u/kjhduai/">
     <img src="https://api.iconify.design/simple-icons/leetcode.svg?color=%23FFA116" height="48" width="48" alt="LeetCode"/>
   </a>
+  <a href="https://www.codechef.com/users/sameer2305">
+    <img src="https://api.iconify.design/simple-icons/codechef.svg?color=%23A47C48" height="48" width="48" alt="CodeChef"/>
+  </a>
+
 </p>
 
 
